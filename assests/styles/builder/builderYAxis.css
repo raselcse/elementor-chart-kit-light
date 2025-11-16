@@ -1,0 +1,117 @@
+.c5tgk1pxi7_control_contentDiv_renderDiv_item {
+    border-bottom: 1px solid #ccc;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_item_iconList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 2px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv {
+    margin-top: 20px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_content {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 5px;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_icon_container {
+    cursor: pointer;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_icon {
+    transform: scale(0.4) !important;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_btn {
+    background-color: rgba(51, 51, 51, 0.05);
+    border-radius: 8px;
+    border-width: 0;
+    color: #333333;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: 500;
+    padding: 8px 10px;
+    text-align: center;
+}
+
+/* ====================== x axis list ====================== */
+.c5tgk1pxi7_control_contentDiv_xAxisList_container {
+    margin-top: 12px;
+}
+
+.c5tgk1pxi7_control_contentDiv_xAxisList_header {
+    font-weight: 500;
+}
+
+.c5tgk1pxi7_control_contentDiv_xAxisList {
+    margin-top: 6px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 5px;
+    row-gap: 7px;
+}
+
+.c5tgk1pxi7_control_contentDiv_xAxisList_item {
+    font-size: 12px;
+    padding: 5px 8px !important;
+    border-radius: 5px;
+    background-color: #D5D5D9;
+    cursor: pointer;
+}
+
+/* ============== action div ================= */
+.c5tgk1pxi7_control_contentDiv_actionDiv {
+    margin-top: 20px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_content {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 5px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_btn {
+    background-color: rgba(51, 51, 51, 0.05);
+    border-radius: 8px;
+    border-width: 0;
+    color: #333333;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: 500;
+    padding: 8px 10px;
+    text-align: center;
+}
+
+/* ============== action div y axis input ================= */
+.c5tgk1pxi7_control_contentDiv_renderDiv_item_inputContainer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_item_inputContainer_input {
+    margin-left: 15px;
+    border: none;
+    border-bottom: 1px solid #ccc !important;
+    width: 80%;
+    max-width: 100px;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_item_inputContainer_updateIcon {
+    transform: scale(0.7);
+    cursor: pointer;
+}

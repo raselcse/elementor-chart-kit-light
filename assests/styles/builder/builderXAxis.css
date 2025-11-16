@@ -1,0 +1,108 @@
+
+
+.renderDiv_l1X0P {
+
+    /* display: flex;
+    align-items: center;
+    justify-content:flex-start;
+    flex-wrap: wrap;
+    row-gap: 3px;
+    column-gap: 3px; */
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_item {
+    border-bottom: 1px solid #ccc;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_item_iconList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    column-gap: 2px;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_icon_container {
+    cursor: pointer;
+}
+
+.c5tgk1pxi7_control_contentDiv_renderDiv_icon {
+    transform: scale(0.4) !important;
+}
+
+
+/* ============== action div ================= */
+.c5tgk1pxi7_control_contentDiv_actionDiv {
+    margin-top: 20px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_content {
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 5px;
+}
+
+.c5tgk1pxi7_control_contentDiv_actionDiv_btn {
+    background-color: rgba(51, 51, 51, 0.05);
+    border-radius: 8px;
+    border-width: 0;
+    color: #333333;
+    cursor: pointer;
+    display: inline-block;
+    font-weight: 500;
+    padding: 8px 10px;
+    text-align: center;
+}
+
+/* =============================== color scale =============================== */
+.c5tgk1pxi7_colorScale_contentDiv_actionDiv_content {
+    display: block !important;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv {
+    display: flex;
+    flex-direction: column;
+    row-gap: 6px;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item {
+    padding: 3px;
+    display: flex;
+    align-items: center;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item:hover {
+    background-color: #f1f1f1;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item_title {
+    flex: 0 0 30%;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item_numRange {
+    flex: 0 0 30%;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item_ColorDiv {
+    flex: 0 0 20%;
+    display: flex;
+    justify-content: center;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item_ColorSpan {
+    display: inline-block;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+}
+
+.c5tgk1pxi7_colorScale_contentDiv_renderDiv_item_iconDiv {
+    flex: 0 0 20%;
+    display: flex;
+    justify-content: flex-end;
+}

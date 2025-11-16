@@ -1,0 +1,392 @@
+.wphoop_plugin_dashboard.elementor-chart-kit {
+    width: 100%;
+    margin:auto;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit a.nav-tab{
+     background-color:#f6f6f6;
+     padding: 12px 22px 12px 22px;
+     font-size:16px;
+     border-radius: 10px;
+     border: 0px;
+     margin: 0 20px 0px 0px;
+}
+.nav-tab-wrapper , .modules-section , .logo-row .inner,.eck-hero-section, .eck-feature-box{
+    width: 70%;
+    margin: 0 auto;
+}
+
+.wphoop_plugin_dashboard.elementor-chart-kit .logo-row .inner{
+    padding:20px 20px;
+}
+
+.wphoop_plugin_dashboard.elementor-chart-kit .logo-row img {
+    width: 200px;
+}
+/* icon for menu */
+a.toplevel_page_elementor-chart-kit img {
+    width:12px;
+}
+
+.wphoop_plugin_dashboard.elementor-chart-kit a.nav-tab.nav-tab-active {
+    background-color:#a542c1;
+    color:#fff;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit .logo-row{
+    background-color: #EFF1FA;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit .logo-row a{
+    display:inline-block;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit .menu-row{
+    background-color:#fff;
+}
+.modules-section h3 {
+    margin-top: 30px;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit h1{
+    padding:20px 10px;
+    font-size:36px;
+    line-height:1.3em;
+}
+.wphoop_plugin_dashboard.elementor-chart-kit .nav-tab-wrapper{
+    padding:20px 10px;
+    font-size:36px;
+    line-height:1.3em;
+    border: 0px;
+}
+
+.wphoop_plugin_dashboard.elementor-chart-kit a.licence_activate_btn {
+    width: auto;
+    background-color: #a542c1;
+    padding: 12px 28px 12px 28px;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 24px;
+    display: inline-block;
+}
+/* Get Started */
+.eck-hero-section {
+    display:flex;
+    margin-top: 30px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0px 4px 20px 0px #0000000F, 0px 1px 8px 0px #00000008;
+}
+.eck-hero-section .left-area, .eck-hero-section .right-area {
+ padding:20px;
+}
+.eck-hero-section .left-area{
+    color:#222222;
+}
+.eck-hero-section .left-area h2{
+    font-size:36px;
+    font-weight:600;
+    line-height: 1.2em;
+}
+.eck-hero-section .left-area p{
+    font-size:16px;
+    font-weight:400;
+    
+}
+
+.eck-hero-section .left-area ul li{
+    list-style:circle;
+    margin-left:20px;
+    line-height: 1.7em;
+    font-size:16px;
+}
+
+.eck-feature-box {
+    display:flex;
+    padding: 20px 0px;
+    gap: 20px;
+    flex: 1 4 25%;
+}
+
+.eck-feature-box .items{
+    border-radius:10px;
+    padding: 20px 20px;
+    box-shadow: 0px 4px 20px 0px #0000000F, 0px 1px 8px 0px #00000008;
+    background-color:#fff;
+    /* flex: 1 4 25%; */
+}
+
+/* Module section */
+
+.elementor-chart-kit .modules-section input.button-primary {
+    margin-top: 20px !important;
+    background-color: #a542c1;
+    border-color: #c984dd;
+}
+
+.elementor-chart-kit .modules-section input.button-primary:hover {
+    margin-top: 20px !important;
+    background-color: #ba32e1;
+    border-color: #c984dd;
+}
+
+/* License and Extention */
+
+.elementor-chart-kit .tab-content {
+    display: none;
+}
+
+.eck-settings-page {
+    display: flex;
+    margin-top: 20px;
+    width: 70%;
+    margin: 0 auto;
+}
+
+.eck-settings-sidebar {
+    width: 200px;
+    padding-right: 10px;
+    margin-top: 30px;
+}
+
+.eck-settings-menu {
+    list-style-type: none;
+    background-color: #fff;
+    padding: 24px 12px;
+    box-shadow: 0px 0px 20px 0px #00000014;
+    border-radius: 10px;
+    margin-top: 0px;
+}
+
+.eck-settings-menu li {
+    margin-bottom: 15px;
+}
+
+.eck-settings-link {
+    text-decoration: none;
+    font-size: 1.2em;
+    color: #232323;
+    display: block;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.eck-settings-link:hover {
+    background-color: #f1f1f1;
+}
+
+.elementor-chart-kit-license input[name="ECK_license_activate"]{
+    background-color:#fff;
+    border: 1px solid #2290BF;
+    color:#2290BF;
+}
+
+.elementor-chart-kit-license input[name="ECK_license_deactivate"]{
+    background-color:#2290BF;
+    border: 1px solid #2290bfad;
+    color:#fff;
+}
+
+.elementor-chart-kit-license input[name="ECK_license_deactivate"]:hover{
+    background-color:none;
+    border: 0px solid #2290bfad;
+    color:#fff;
+}
+
+.eck-settings-link.active {
+    background-color: #e3b9ef;
+    color: #4e3434;
+    font-size: 16px;
+}
+
+.eck-settings-content {
+    flex-grow: 1;
+    padding-left: 20px;
+    margin-top: 30px;
+}
+
+.eck-settings-tab {
+    display: none;
+}
+
+.eck-settings-tab.active {
+    display: block;
+}
+
+
+.elementor-chart-kit .button-primary {
+    background-color: #0073aa;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+
+.elementor-chart-kit .button-secondary {
+    background-color: #f1f1f1;
+    color: #0073aa;
+    border-radius: 5px;
+    border: 1px solid #0073aa;
+}
+
+.elementor-chart-kit .button-primary:hover,
+.elementor-chart-kit .button-secondary:hover {
+    opacity: 0.9;
+}
+
+/* Make the grid responsive */
+@media (max-width: 900px) {
+    .eck-links-list {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on smaller screens */
+    }
+}
+
+@media (max-width: 600px) {
+    .eck-links-list {
+        grid-template-columns: 1fr; /* 1 column on very small screens */
+    }
+}
+
+/* Licence */
+
+/* license option */
+.elementor-chart-kit-license {
+    background-color: #ffffff;
+    padding: 0 15px 15px;
+    box-shadow: 0 5px 30px rgb(0 0 0 / 10%);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 0px;
+}
+.elementor-chart-kit-license .title {
+    background-color: #a542c1;
+    line-height: 2.4em;
+    font-size: 22px;
+    font-weight: 500;
+    color: #fff;
+    padding-left: 30px;
+    margin: 0px -30px;
+    background-repeat: no-repeat;
+    background-position: 99.5% center;
+    background-size: 37px;
+}
+.elementor-chart-kit-license form {
+    padding-top: 16px;
+}
+.elementor-chart-kit-license input[type="text"] {
+    background-color: #F1F5F9;
+    border-radius: 0;
+    border: 0;
+    margin-right: 10px;
+}
+.elementor-chart-kit-license .form-table th {
+    font-size: 20px;
+    font-weight: 500;
+    color: #222222;
+}
+.elementor-chart-kit-license #submit,
+.elementor-chart-kit-license input[type="submit"] {
+    background-color: #a542c1;
+    border-radius: 3px;
+    border: none;
+    display: inline-block;
+    cursor: pointer;
+    color: #ffffff;
+    font-family: Arial;
+    font-size: 16px;
+    padding: 10px 19px;
+    text-decoration: none;
+    text-shadow: none;
+    transition: all 0.3s;
+    box-shadow: 0 5px 30px rgb(0 0 0 / 10%);
+    position: relative;
+    line-height: 1em;
+}
+.elementor-chart-kit-license #submit:hover,
+.elementor-chart-kit-license input[type="submit"]:hover {
+    background-color: #a542c1;
+    color: #fff;
+}
+.elementor-chart-kit span.dick-license-status {
+    text-transform: uppercase;
+    font-weight: 500;
+    display: inline-block;
+    color: #2290BF !important;
+    font-size: 20px;
+}
+
+    /* background-image: url(../../public/css/img/flash.png);
+    background-repeat: no-repeat;
+    background-position: 99.5% center;
+    background-size: 37px; */
+
+.elementor-chart-kit .module-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.elementor-chart-kit .module-item {
+    text-align: center;
+    padding: 20px 20px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0px 4px 20px 0px #0000000F, 0px 1px 8px 0px #00000008;
+}
+
+.elementor-chart-kit .module-image {
+    width: auto;
+    display: block;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.elementor-chart-kit .module-label {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    color: #09003D;
+    font-weight: 500;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.elementor-chart-kit .module-label input[type="checkbox"] {
+    display: none; /* Hide the actual checkbox */
+}
+
+/* Toggle switch styling */
+.elementor-chart-kit .toggle-switch {
+    width: 40px;
+    height: 20px;
+    background-color: #D9D9D9; /* Neutral color for the disabled state */
+    border-radius: 15px;
+    position: relative;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s;
+}
+
+.elementor-chart-kit .toggle-switch::before {
+    content: "";
+    width: 18px;
+    height: 18px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 1px;
+    left: 1px;
+    transition: transform 0.3s;
+}
+
+/* Enabled (checked) state styling */
+.elementor-chart-kit input[type="checkbox"]:checked + .toggle-switch {
+    background-color: #a542c1; /* Blue color for enabled state */
+}
+
+.elementor-chart-kit input[type="checkbox"]:checked + .toggle-switch::before {
+    background-color: #fefefe; /* Blue color for enabled state */
+}
+
+.elementor-chart-kit input[type="checkbox"]:checked + .toggle-switch::before {
+    transform: translateX(20px);
+}

@@ -1,0 +1,4 @@
+Version 1.0.0 ( 10 Jan, 2025 )
+- Initial Release.
+- Widgets Added: 17 Chart Widgets.
+- Fetaure Added: X Axis, Y Axis, Legend, Marker etc many more feature added.
