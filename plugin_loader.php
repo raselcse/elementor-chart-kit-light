@@ -115,7 +115,7 @@ class Plugin_Loader
     * @since 1.0.0
     */
     public function init_widgets() {
-        $Chart_kit_Module =  new \Admin\ECK_Light_Light_Light_Dashboard();
+        $Chart_kit_Module =  new \Admin\ECK_Light_Dashboard();
         $Chart_kit_Module->eck_module_include(); 
         // require_once (C5Tgk1PxI7_ROOTPATH . '/widgets/column_chart.php');
         // require_once (C5Tgk1PxI7_ROOTPATH . '/widgets/bar_chart.php');
